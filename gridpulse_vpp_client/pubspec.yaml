@@ -1,0 +1,11 @@
+name: gridpulse_vpp_client
+description: Serverpod client library for the GridPulse VPP application.
+
+environment:
+  sdk: '^3.12.2'
+
+resolution: workspace
+
+dependencies:
+  serverpod_auth_idp_client: 4.2.0
+  serverpod_client: 4.2.0

@@ -1,0 +1,9 @@
+class: GridNode
+table: grid_node
+fields:
+  name: String
+  nodeType: String
+  currentGenerationKw: double
+  currentLoadKw: double
+  batteryPercent: double
+  greenCredits: double

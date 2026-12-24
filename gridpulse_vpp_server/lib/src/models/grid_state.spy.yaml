@@ -1,0 +1,7 @@
+class: GridState
+table: grid_state
+fields:
+  scenarioName: String
+  currentTariff: double
+  gridFrequencyHz: double
+  totalCo2SavedKg: double

@@ -1,0 +1,9 @@
+class: EnergyTrade
+table: energy_trade
+fields:
+  sellerName: String
+  buyerName: String
+  kwhTransferred: double
+  pricePerKwh: double
+  co2SavedKg: double
+  timestamp: DateTime

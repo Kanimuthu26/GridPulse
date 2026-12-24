@@ -1,0 +1,6 @@
+class: VppSnapshot
+fields:
+  gridState: GridState
+  nodes: List<GridNode>
+  recentTrades: List<EnergyTrade>
+  updatedAt: DateTime
